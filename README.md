@@ -13,7 +13,8 @@ Personal student developer portfolio website built by **Piyush Mahajan** (B.Tech
 | **Website Repository** | https://github.com/mahajanpiyush273-art/portfolio-website |
 | **Capstone Repository (`DeveloperPortfolio`)** | https://github.com/mahajanpiyush273-art/DeveloperPortfolio |
 | **Capstone GitHub Pages** | https://mahajanpiyush273-art.github.io/DeveloperPortfolio/ |
-| **Technical Resume (PDF)** | https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/resume.pdf |
+| **Technical Resume (PDF)** | https://mahajanpiyush273-art.github.io/portfolio-website/resume.pdf |
+| **Technical Resume (DeveloperPortfolio)** | https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/resume.pdf |
 | **GitHub Profile** | https://github.com/mahajanpiyush273-art |
 | **LinkedIn Profile** | https://www.linkedin.com/in/piymahajan |
 | **Email** | mailto:mahajanpiyush273@gmail.com |
